@@ -1,1 +1,1 @@
-* [First document](https://github.com/chawpyaelwin-scm/OJT/wiki/Sample-document)
+* [First document](https://github.com/chawpyaelwin-scm/OJT/wiki/First-document)
