@@ -1,1 +1,1 @@
-Welcome to the OJT wiki!
+* [First document](https://github.com/chawpyaelwin-scm/OJT/wiki/Sample-document)
